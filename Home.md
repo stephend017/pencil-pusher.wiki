@@ -5,7 +5,7 @@ Welcome to the `pencil-pusher` wiki. This wiki is broken into 3 different parts,
 - **[General Usage](https://github.com/stephend017/pencil-pusher/wiki/General-Usage)**
   - **[Setup](https://github.com/stephend017/pencil-pusher/wiki/Setup)**
   - **[Configuration](https://github.com/stephend017/pencil-pusher/wiki/Configuration)**
-  - **[Supported Languages]()**
+  - **[Languages](https://github.com/stephend017/pencil-pusher/wiki/Languages)**
     - **[Python]()**
     - **[In Development]()**
     - **[Request a Language]()**
