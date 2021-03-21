@@ -39,3 +39,6 @@ This is the most basic version of the configuration file required for this actio
 ```
 
 > this will generate source documentation for every file in the package `mypackage` which is located at the root level of the repository.
+
+
+Once both of these steps are completed your action should be all set to run. 
