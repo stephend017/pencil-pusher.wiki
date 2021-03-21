@@ -1,3 +1,3 @@
-- **[General Usage]()**
-  - **[Setup]()**
-  - **[Configuration]()**
+- **[General Usage](https://github.com/stephend017/pencil-pusher/wiki/General-Usage)**
+  - **[Setup](https://github.com/stephend017/pencil-pusher/wiki/Setup)**
+  - **[Configuration](https://github.com/stephend017/pencil-pusher/wiki/Configuration)**
