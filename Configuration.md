@@ -41,3 +41,6 @@ Here is a list of rules for defining file paths in this configuration file.
 - All paths can NOT start with a leading slash
 - Any path to a directory must end in a slash
 
+# 🔠 Languages
+Currently `pencil-pusher` only supports python. The config file however, is designed for the potential of more than just python. This means that to enable python file documentation you need to include the `python` config option. for more information on this option and its settings see **[Languages]()**
+
