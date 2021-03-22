@@ -2,3 +2,4 @@
   - **[Setup](https://github.com/stephend017/pencil-pusher/wiki/Setup)**
   - **[Configuration](https://github.com/stephend017/pencil-pusher/wiki/Configuration)**
   - **[Languages](https://github.com/stephend017/pencil-pusher/wiki/Languages)**
+    - **[Python](https://github.com/stephend017/pencil-pusher/wiki/Python)**
