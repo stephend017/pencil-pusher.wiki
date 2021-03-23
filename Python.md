@@ -6,3 +6,4 @@ Python is the original language this project was designed for. The package used 
 | ---         | ---  | ---     | ---      | ---         |
 | include_init_files | `bool` | `False` | `False` | A flag denoting if `__init__` files should be included when generating documentation. |
 | include_main_file | `bool` | `False` | `False` | A flag denoting if the `__main__` file should be included when generating documentation. |
+| module | `str` | `'<repo-name>'` | `False` | The name of the module being documented, default value is the name of the repo |
