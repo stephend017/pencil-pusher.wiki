@@ -3,9 +3,3 @@ Here is a list of all languages that are supported by `pencil-pusher` as well as
 
 # ✔️ Currently Supported
 - **[python](https://github.com/stephend017/pencil-pusher/wiki/Python)**
-
-# 🚧 Planned
-none at the moment
-
-# 📄 Request a Language
-**[Request a Language]()**
