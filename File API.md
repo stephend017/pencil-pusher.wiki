@@ -15,7 +15,7 @@ class FileUtil()
 ```
 
 <a name="pencil_pusher.file_util.FileUtil.query_directory"></a>
-#### query\_directory
+### query\_directory
 
 ```python
  | @staticmethod

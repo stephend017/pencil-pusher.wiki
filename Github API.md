@@ -21,7 +21,7 @@ class GithubAPI()
 ```
 
 <a name="pencil_pusher.github_api.GithubAPI.__init__"></a>
-#### \_\_init\_\_
+### \_\_init\_\_
 
 ```python
  | __init__(personal_access_token: str = "")
@@ -36,7 +36,7 @@ complex github operations
   for authentication.
 
 <a name="pencil_pusher.github_api.GithubAPI.clone_repo"></a>
-#### clone\_repo
+### clone\_repo
 
 ```python
  | clone_repo(owner: str, repo: str, local_path: str = "")
@@ -51,7 +51,7 @@ Clones a given github repo to a given local file path
 - `local_path` _str_ - the local path to store this repo
 
 <a name="pencil_pusher.github_api.GithubAPI.full_update"></a>
-#### full\_update
+### full\_update
 
 ```python
  | full_update(owner: str, repo: str, path: str)
@@ -69,7 +69,7 @@ NOTE: will not create a commit if no files were changed
 - `path` _str_ - the location of the repo
 
 <a name="pencil_pusher.github_api.GithubAPI.get_public_file"></a>
-#### get\_public\_file
+### get\_public\_file
 
 ```python
  | @staticmethod
