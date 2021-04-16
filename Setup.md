@@ -22,7 +22,7 @@ jobs:
         # to the tag of the most recent release i.e. 
         # stephend017/ghapd@v1.0.0 which will prevent new changes 
         # from breaking the workflow you configure
-        - uses: stephend017/ghapd@main
+        - uses: stephend017/pencil-pusher@main
           with:
             github_token: ${{ secrets.GITHUB_TOKEN }}
 ```
